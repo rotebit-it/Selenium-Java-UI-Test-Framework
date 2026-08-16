@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selenium 4 Hybrid Framework Suite" verbose="1">
+
+    <!-- Day 4/8: Listener auto-wires Extent + Allure reporting and
+         screenshot-on-failure for every test in this suite. -->
+    <listeners>
+        <listener class-name="com.training.selenium.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Smoke Suite">
+        <classes>
+            <class name="com.training.selenium.tests.Day06_PageObjectModelTest">
+                <methods>
+                    <include name="testSuccessfulLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Day 4: parallel="methods" runs each test method in its own thread -->
+    <test name="Full Regression Suite" parallel="methods" thread-count="3">
+        <classes>
+            <class name="com.training.selenium.tests.Day02_03_WaitsAndActionsTest"/>
+            <class name="com.training.selenium.tests.Day06_PageObjectModelTest"/>
+            <class name="com.training.selenium.tests.Day07_HybridDataDrivenTest"/>
+        </classes>
+    </test>
+
+</suite>

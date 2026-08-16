@@ -1,0 +1,12 @@
+[
+  {
+    "customerName": "Priya Sharma",
+    "items": ["Sauce Labs Backpack", "Sauce Labs Bike Light"],
+    "address": { "city": "Bengaluru", "zipCode": "560001" }
+  },
+  {
+    "customerName": "Arjun Mehta",
+    "items": ["Sauce Labs Bolt T-Shirt"],
+    "address": { "city": "Pune", "zipCode": "411001" }
+  }
+]
