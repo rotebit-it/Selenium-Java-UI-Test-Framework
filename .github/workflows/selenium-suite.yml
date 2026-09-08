@@ -10,8 +10,8 @@ on:
     branches: [ main ]
   pull_request:
     branches: [ main ]
-  schedule:
-    - cron: '0 2 * * *'   # nightly full regression
+  # schedule:
+    # - cron: '0 2 * * *'   # nightly full regression
 
 jobs:
   ui-automation-tests:
